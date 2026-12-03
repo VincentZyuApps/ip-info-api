@@ -1,13 +1,11 @@
 {
   "name": "vore.top",
   "url": "https://api.vore.top/api/IPdata?ip=8.8.8.8",
-  "status": "http_500",
-  "elapsed_ms": 4377.14,
+  "status": "error",
+  "elapsed_ms": 52.8,
   "remark": "已失效",
   "supports_ip": true,
-  "result": {
-    "raw": "<html>\n<head>\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n\t<title>500</title>\n</head>\n<body>\n<div id='main'>\n<i><h2>Something error:</h2></i>\n<p><h3>500</h3><h3><font color='red'>max connect limit.</font></h3></p>\n<p>Please check or <a href='javascript:location.reload()'>try again</a> later.</p>\n<div>hostname: kangle server us cdn</div></div>\n<!-- padding for ie -->\n<!-- padding for ie -->\n<!-- padding for ie -->\n<!-- padding for ie -->\n<!-- padding for ie -->\n<!-- paddi"
-  },
-  "error": null,
+  "result": null,
+  "error": "Cannot connect to host api.vore.top:443 ssl:default [Connect call failed ('127.0.0.1', 443)]",
   "test_ip": "8.8.8.8"
 }
