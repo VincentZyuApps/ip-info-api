@@ -1,11 +1,24 @@
 {
   "name": "ipapi.is",
   "url": "https://api.ipapi.is/?ip=9.9.9.9",
-  "status": "error",
-  "elapsed_ms": 180.04,
+  "status": "success",
+  "elapsed_ms": 20.51,
   "remark": "",
   "supports_ip": true,
-  "result": null,
-  "error": "Cannot connect to host api.ipapi.is:443 ssl:default [Connect call failed ('173.199.114.223', 443)]",
+  "result": {
+    "ip": "9.9.9.9",
+    "hostname": "dns9.quad9.net",
+    "is_bogon": false,
+    "company": "Quad9",
+    "asn": "AS19281 Quad9",
+    "city": "Berkeley",
+    "region": "California",
+    "country": "United States",
+    "lat": 37.87159,
+    "lon": -122.27275,
+    "timezone": "America/Los_Angeles",
+    "docs": "https://ipapi.is/free-tier.html?ref=api"
+  },
+  "error": null,
   "test_ip": "9.9.9.9"
 }

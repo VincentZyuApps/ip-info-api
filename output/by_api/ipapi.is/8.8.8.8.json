@@ -1,11 +1,24 @@
 {
   "name": "ipapi.is",
   "url": "https://api.ipapi.is/?ip=8.8.8.8",
-  "status": "error",
-  "elapsed_ms": 235.91,
+  "status": "success",
+  "elapsed_ms": 20.26,
   "remark": "",
   "supports_ip": true,
-  "result": null,
-  "error": "Cannot connect to host api.ipapi.is:443 ssl:default [Connect call failed ('173.199.114.223', 443)]",
+  "result": {
+    "ip": "8.8.8.8",
+    "hostname": "dns.google",
+    "is_bogon": false,
+    "company": "Google LLC",
+    "asn": "AS15169 Google LLC",
+    "city": "Mountain View",
+    "region": "California",
+    "country": "United States",
+    "lat": 37.38605,
+    "lon": -122.08385,
+    "timezone": "America/Los_Angeles",
+    "docs": "https://ipapi.is/free-tier.html?ref=api"
+  },
+  "error": null,
   "test_ip": "8.8.8.8"
 }

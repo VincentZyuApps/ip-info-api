@@ -1,11 +1,24 @@
 {
   "name": "ipapi.is",
   "url": "https://api.ipapi.is/?ip=1.1.1.1",
-  "status": "error",
-  "elapsed_ms": 27.79,
+  "status": "success",
+  "elapsed_ms": 20.18,
   "remark": "",
   "supports_ip": true,
-  "result": null,
-  "error": "Cannot connect to host api.ipapi.is:443 ssl:default [Connect call failed ('173.199.114.223', 443)]",
+  "result": {
+    "ip": "1.1.1.1",
+    "hostname": "one.one.one.one",
+    "is_bogon": false,
+    "company": "APNIC Research and Development",
+    "asn": "AS13335 Cloudflare, Inc.",
+    "city": "Brisbane",
+    "region": "Queensland",
+    "country": "Australia",
+    "lat": -27.46754,
+    "lon": 153.02809,
+    "timezone": "Australia/Brisbane",
+    "docs": "https://ipapi.is/free-tier.html?ref=api"
+  },
+  "error": null,
   "test_ip": "1.1.1.1"
 }
