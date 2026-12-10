@@ -1,11 +1,14 @@
 {
   "name": "torproject",
   "url": "https://check.torproject.org/api/ip",
-  "status": "error",
-  "elapsed_ms": 1703.8,
+  "status": "success",
+  "elapsed_ms": 349.79,
   "remark": "",
   "supports_ip": false,
-  "result": null,
-  "error": "Cannot connect to host check.torproject.org:443 ssl:default [Connection reset by peer]",
+  "result": {
+    "IsTor": false,
+    "IP": "64.236.201.20"
+  },
+  "error": null,
   "test_ip": "223.5.5.5"
 }
