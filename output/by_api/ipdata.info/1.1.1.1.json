@@ -2,20 +2,23 @@
   "name": "ipdata.info",
   "url": "https://ipdata.info/json/1.1.1.1",
   "status": "success",
-  "elapsed_ms": 98.44,
+  "elapsed_ms": 99.34,
   "remark": "",
   "supports_ip": true,
   "result": {
     "ip": "1.1.1.1",
     "success": true,
     "type": "IPv4",
+    "continent": "Oceania",
+    "continent_code": "OC",
     "country": "Australia",
     "country_code": "AU",
     "region": "Queensland",
     "city": "Brisbane",
     "latitude": -27.467540740966797,
     "longitude": 153.02809143066406,
-    "timezone": "+10:00",
+    "is_eu": false,
+    "timezone": "Australia/Brisbane",
     "zip": "4000",
     "postal": "4000",
     "calling_code": "61",
@@ -43,9 +46,12 @@
       "isp": "Cloudflare, Inc."
     },
     "time_zone": {
-      "id": "+10:00",
+      "id": "Australia/Brisbane",
+      "abbr": "AEST",
       "is_dst": false,
-      "offset": 0
+      "offset": 36000,
+      "utc": "+10:00",
+      "current_time": "2026-12-26T20:43:23+10:00"
     },
     "currency": {
       "name": "Australian dollar",
@@ -57,7 +63,16 @@
       "proxy": false,
       "vpn": false,
       "tor": false,
-      "hosting": false
+      "hosting": false,
+      "relay": false
+    },
+    "country_facts": {
+      "languages": [
+        "en-AU"
+      ],
+      "tld": ".au",
+      "area_km2": 7686850,
+      "population": 27614411
     }
   },
   "error": null,

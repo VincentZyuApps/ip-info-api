@@ -2,20 +2,23 @@
   "name": "ipdata.info",
   "url": "https://ipdata.info/json/9.9.9.9",
   "status": "success",
-  "elapsed_ms": 99.67,
+  "elapsed_ms": 120.28,
   "remark": "",
   "supports_ip": true,
   "result": {
     "ip": "9.9.9.9",
     "success": true,
     "type": "IPv4",
+    "continent": "North America",
+    "continent_code": "NA",
     "country": "United States of America",
     "country_code": "US",
     "region": "California",
     "city": "Berkeley",
     "latitude": 37.87158966064453,
     "longitude": -122.27275085449219,
-    "timezone": "-08:00",
+    "is_eu": false,
+    "timezone": "America/Los_Angeles",
     "zip": "94709",
     "postal": "94709",
     "calling_code": "1",
@@ -44,9 +47,12 @@
       "isp": "Quad9"
     },
     "time_zone": {
-      "id": "-08:00",
+      "id": "America/Los_Angeles",
+      "abbr": "PST",
       "is_dst": false,
-      "offset": 0
+      "offset": -28800,
+      "utc": "-08:00",
+      "current_time": "2026-12-26T02:43:56-08:00"
     },
     "currency": {
       "name": "United States dollar",
@@ -58,7 +64,19 @@
       "proxy": false,
       "vpn": false,
       "tor": false,
-      "hosting": false
+      "hosting": false,
+      "relay": false
+    },
+    "country_facts": {
+      "languages": [
+        "en-US",
+        "es-US",
+        "haw",
+        "fr"
+      ],
+      "tld": ".us",
+      "area_km2": 9629091,
+      "population": 341784857
     }
   },
   "error": null,
