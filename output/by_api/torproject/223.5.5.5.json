@@ -1,11 +1,14 @@
 {
   "name": "torproject",
   "url": "https://check.torproject.org/api/ip",
-  "status": "timeout",
-  "elapsed_ms": 10985.45,
+  "status": "success",
+  "elapsed_ms": 312.14,
   "remark": "",
   "supports_ip": false,
-  "result": null,
-  "error": "请求超时",
+  "result": {
+    "IsTor": false,
+    "IP": "57.154.219.17"
+  },
+  "error": null,
   "test_ip": "223.5.5.5"
 }
