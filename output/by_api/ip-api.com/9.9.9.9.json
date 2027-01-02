@@ -1,11 +1,26 @@
 {
   "name": "ip-api.com",
   "url": "http://ip-api.com/json/9.9.9.9?lang=zh-CN",
-  "status": "timeout",
-  "elapsed_ms": 10996.61,
+  "status": "success",
+  "elapsed_ms": 9.64,
   "remark": "支持中文",
   "supports_ip": true,
-  "result": null,
-  "error": "请求超时",
+  "result": {
+    "status": "success",
+    "country": "美国",
+    "countryCode": "US",
+    "region": "CA",
+    "regionName": "加州",
+    "city": "伯克利",
+    "zip": "94709",
+    "lat": 37.8806,
+    "lon": -122.268,
+    "timezone": "America/Los_Angeles",
+    "isp": "Quad9",
+    "org": "Quad9",
+    "as": "AS19281 Quad9",
+    "query": "9.9.9.9"
+  },
+  "error": null,
   "test_ip": "9.9.9.9"
 }
